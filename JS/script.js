@@ -75,6 +75,12 @@ function projectCard(p) {
 const grid = $("[data-grid]");
 grid.innerHTML = (window.PROJECTS || []).map(projectCard).join("");
 
+// esconde filtros sem projetos (ex.: nenhum "App" cadastrado)
+$$("[data-filters] button[data-filter]").forEach((btn) => {
+  const cat = btn.dataset.filter;
+  btn.hidden = cat !== "todos" && !(window.PROJECTS || []).some((p) => p.categoria === cat);
+});
+
 /* ===== Filtros (com View Transitions quando disponível) ===== */
 $("[data-filters]").addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-filter]");
