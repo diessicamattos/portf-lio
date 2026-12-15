@@ -1,396 +1,358 @@
 <!DOCTYPE html>
-<html lang="PT-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./CSS/styles.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <title>Portfólio</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diéssica Mattos — Desenvolvedora Full-Stack | Sistemas e SaaS sob medida</title>
+  <meta name="description" content="Desenvolvo sistemas web, SaaS, catálogos digitais e landing pages para pequenos negócios. React, Next.js, TypeScript, Node.js, C#/.NET e Supabase.">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://portf-lio-azure.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Diéssica Mattos — Sistemas e SaaS sob medida">
+  <meta property="og:description" content="Sistemas web que organizam o seu negócio: agenda online, gestão de restaurante, ordens de serviço, leads e catálogos.">
+  <meta property="og:url" content="https://portf-lio-azure.vercel.app/">
+  <meta property="og:image" content="https://portf-lio-azure.vercel.app/img/projeto9-1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/ft-about.webp" type="image/webp">
+  <link rel="stylesheet" href="CSS/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Diéssica Mattos",
+    "jobTitle": "Desenvolvedora Full-Stack",
+    "url": "https://portf-lio-azure.vercel.app/",
+    "image": "https://portf-lio-azure.vercel.app/img/ft-about.webp",
+    "knowsAbout": ["React", "Next.js", "TypeScript", "Node.js", "C#", "ASP.NET", "Python", "SQL", "Supabase", "SaaS"],
+    "sameAs": [
+      "https://www.linkedin.com/in/di%C3%A9ssica-mattos-9871a6275/",
+      "https://github.com/diessicamattos"
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
 
-    <header>
-        <a href="#" class="logo">Portfólio</a>
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo" aria-label="Diéssica Mattos — início">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span><span>diéssica<span class="accent">.dev</span></span>
+      </a>
 
-        <div class="nav">
-            <a href="#home">home</a>
-            <a href="#portfolio">portfolio</a>
-            <a href="#contact">Contact</a>
-            <a href="#about">about</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu" data-menu-btn>
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="menu" id="menu" data-menu>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato" class="btn btn-sm">Pedir orçamento</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero container" id="inicio">
+      <div class="hero-text">
+        <p class="badge"><span class="dot" aria-hidden="true"></span> Disponível para novos projetos</p>
+        <h1>Sistemas que <span class="grad">organizam</span> o seu negócio.</h1>
+        <p class="lead">
+          Sou <strong>Diéssica Mattos</strong>, desenvolvedora full-stack.
+          Crio SaaS, sistemas web, catálogos e landing pages para quem quer sair da planilha e vender mais.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#contato" class="btn">Falar comigo</a>
+          <a href="#projetos" class="btn btn-ghost">Ver projetos</a>
         </div>
 
-        <div class="nav-responsive">
-            <a href="#home">home</a>
-            <a href="#portfolio">portfolio</a>
-            <a href="#contact">Contact</a>
-            <a href="#about">about</a>
-        </div>
+        <ul class="stats" aria-label="Números">
+          <li><strong>50+</strong><span>projetos publicados</span></li>
+          <li><strong>3+</strong><span>SaaS próprios no ar</span></li>
+          <li><strong>Full-stack</strong><span>do banco ao deploy</span></li>
+        </ul>
+      </div>
 
-        <div class="menu-hamburguer">
-            <div class="bar1"></div>
-            <div class="bar2"></div>
-            <div class="bar3"></div>
-        </div>
-    </header>
-
-    <!-- Home -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Olá! Eu sou</h3>
-            <h1>Diéssica Mattos</h1>
-            <h3><span>Desenvolvimento</span> de <span>Sistemas</span></h3>
-
-            <div class="social-media">
-                <a href="https://www.linkedin.com/in/di%C3%A9ssica-mattos-9871a6275/" target="_blank"><i class='bx bxl-linkedin'></i></a>
-                <a href="#"><i class='bx bxl-instagram'></i></a>
-                <a href="https://github.com/diessicamattos" target="_blank"><i class='bx bxl-github'></i></a>
-            </div>
-
-            <div>
-                <a class="btn" href="CV DIÉSSICA MATTOS.pdf" download="">Download CV</a>
-            </div>
-        </div>
-
-        <div class="home-img">
-            <img src="IMAGENS/ft-about.png" alt="foto-perfil">
-        </div>
+      <div class="hero-img">
+        <div class="glow" aria-hidden="true"></div>
+        <img src="img/ft-about.webp" width="760" height="1351" alt="Foto de Diéssica Mattos sorrindo, de braços cruzados" fetchpriority="high">
+        <div class="float-card fc-1" aria-hidden="true"><span class="mono">next.js</span> + <span class="mono">supabase</span></div>
+        <div class="float-card fc-2" aria-hidden="true"><span class="ok-dot"></span> deploy concluído</div>
+      </div>
     </section>
-    <!-- /Home -->
 
-
-
-    <!-- PORTFÓLIO -->
-<section class="portfolio" id="portfolio">
-    <h2>Latest <span>projects</span></h2>
-
-    <div class="portfolio-container">
-
-        <!-- Cada projeto segue o mesmo padrão abaixo -->
-
-        <!-- Projeto 1 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto1-1.png" class="active">
-                <img src="IMAGENS/projeto1-2.png">
-                <img src="IMAGENS/projeto1-3.png">
-                <img src="IMAGENS/projeto1-4.png">
-            </div>
-
-            <p class="project-title">Landingpage - Oficial</p>
-            <a href="https://oficial-adaptu.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 2 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto2-1.png" class="active">
-                <img src="IMAGENS/projeto2-2.png">
-            </div>
-
-            <p class="project-title">Catálogo Imobiliária - Amostragem</p>
-            <a href="https://catalogo-imobiliaria.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 3 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto3-1.png" class="active">
-                <img src="IMAGENS/projeto3-2.png">
-            </div>
-
-            <p class="project-title">Agenda Online - Admin Oficial</p>
-            <a href="https://agenda-online-3jh6.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 4 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto4-1.png" class="active">
-                <img src="IMAGENS/projeto4-2.png">
-                <img src="IMAGENS/projeto4-3.png">
-                <img src="IMAGENS/projeto4-4.png">
-                <img src="IMAGENS/projeto4-5.png">
-                <img src="IMAGENS/projeto4-6.png">
-                <img src="IMAGENS/projeto4-7.png">
-            </div>
-
-            <p class="project-title">Agenda Online - Cliente Oficial</p>
-            <a href="https://agenda-online-eta.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 5 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto5-1.png" class="active">
-                <img src="IMAGENS/projeto5-2.png">
-                <img src="IMAGENS/projeto5-3.png">
-                <img src="IMAGENS/projeto5-4.png">
-                <img src="IMAGENS/projeto5-5.png">
-                <img src="IMAGENS/projeto5-6.png">
-                <img src="IMAGENS/projeto5-7.png">
-                <img src="IMAGENS/projeto5-8.png">
-                <img src="IMAGENS/projeto5-9.png">
-                <img src="IMAGENS/projeto5-10.png">
-            </div>
-
-            <p class="project-title">Gestão Leads - Admin</p>
-            <a href="https://gestao-lead.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-
-        <!-- Projeto 7 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto7-1.png" class="active">
-                <img src="IMAGENS/projeto7-2.png" class="active">
-                <img src="IMAGENS/projeto7-3.png" class="active">
-                <img src="IMAGENS/projeto7-4.png" class="active">
-                <img src="IMAGENS/projeto7-5.png" class="active">
-                <img src="IMAGENS/projeto7-7.png" class="active">
-            </div>
-
-            <p class="project-title">Catálogo de Pijamas - Oficial</p>
-            <a href="https://pijamas-theta.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 8 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto8-1.png" class="active">
-                <img src="IMAGENS/projeto8-2.png" class="active">
-                <img src="IMAGENS/projeto8-3.png" class="active">
-                <img src="IMAGENS/projeto8-4.png" class="active">
-            </div>
-
-            <p class="project-title">Cardápio Online - Oficial</p>
-            <a href="https://sistema-pizzaria-bz1z.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
-
-        <!-- Projeto 9 -->
-        <div class="portfolio-box">
-            <div class="carousel">
-                <button class="prev">&#10094;</button>
-                <button class="next">&#10095;</button>
-
-                <img src="IMAGENS/projeto9-1.png" class="active">
-                <img src="IMAGENS/projeto9-2.png" class="active">
-                <img src="IMAGENS/projeto9-3.png" class="active">
-                <img src="IMAGENS/projeto9-4.png" class="active">
-                <img src="IMAGENS/projeto9-5.png" class="active">
-                <img src="IMAGENS/projeto9-6.png" class="active">
-                <img src="IMAGENS/projeto9-7.png" class="active">
-                <img src="IMAGENS/projeto9-8.png" class="active">
-                <img src="IMAGENS/projeto9-9.png" class="active">
-            </div>
-
-            <p class="project-title">Gestão de Restaurante - Oficial</p>
-            <a href="https://sistema-pizzaria-one.vercel.app/" target="_blank" class="project-link">
-                <i class='bx bx-link-external'></i>
-            </a>
-        </div>
-
+    <!-- MARQUEE STACK -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>C# / .NET</span><span>Python</span><span>PostgreSQL</span><span>Supabase</span><span>Prisma</span><span>Tailwind</span><span>Vite</span><span>Vercel</span>
+        <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>C# / .NET</span><span>Python</span><span>PostgreSQL</span><span>Supabase</span><span>Prisma</span><span>Tailwind</span><span>Vite</span><span>Vercel</span>
+      </div>
     </div>
-</section>
 
-<!-- LIGHTBOX (visualização ampliada) -->
-<div id="lightbox" class="lightbox">
-    <span class="close-btn">&times;</span>
-    
-    <img class="lightbox-img" src="" alt="Imagem ampliada">
+    <!-- DESTAQUES -->
+    <section class="section container" id="projetos">
+      <header class="section-head">
+        <p class="eyebrow">Projetos</p>
+        <h2>Produtos em produção</h2>
+        <p class="section-sub">Sistemas reais, usados por negócios reais. Clique nas imagens para ampliar.</p>
+      </header>
 
-    <button class="lightbox-prev">&#10094;</button>
-    <button class="lightbox-next">&#10095;</button>
-</div>
+      <div class="bento">
+        <!-- AOS -->
+        <article class="card card-feature reveal">
+          <div class="card-visual mock-os" aria-hidden="true">
+            <div class="mock-bar"><i></i><i></i><i></i></div>
+            <div class="mock-cols">
+              <div><b>Aguardando</b><span class="pill">OS #1042</span><span class="pill">OS #1045</span></div>
+              <div><b>Em andamento</b><span class="pill pill-warn">OS #1038</span><span class="pill pill-warn">OS #1040</span><span class="pill pill-warn">OS #1041</span></div>
+              <div><b>Concluída</b><span class="pill pill-ok">OS #1031</span><span class="pill pill-ok">OS #1033</span></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="tag-line">SaaS · Multiempresa · Assinatura</p>
+            <h3>AOS — Ordens de Serviço</h3>
+            <p>Oficinas, assistências técnicas e prestadores criam, acompanham e fecham OS no celular. PDF para o cliente assinar, dashboard de receita e teste grátis.</p>
+            <ul class="chips"><li>Next.js 14</li><li>TypeScript</li><li>Supabase</li><li>Prisma</li><li>Asaas</li></ul>
+            <a class="link" href="https://ods-app.adaptucustom.com.br" target="_blank" rel="noopener noreferrer">Acessar o sistema <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
+        <!-- Restaurante -->
+        <article class="card reveal">
+          <div class="carousel" data-carousel>
+            <img src="img/projeto9-1.webp" width="1353" height="777" alt="Gestão de restaurante: painel de pedidos" class="is-active">
+            <img src="img/projeto9-2.webp" width="1400" height="805" alt="Gestão de restaurante: tela 2" loading="lazy">
+            <img src="img/projeto9-3.webp" width="1400" height="805" alt="Gestão de restaurante: tela 3" loading="lazy">
+            <img src="img/projeto9-4.webp" width="1400" height="805" alt="Gestão de restaurante: tela 4" loading="lazy">
+            <img src="img/projeto9-5.webp" width="1400" height="805" alt="Gestão de restaurante: tela 5" loading="lazy">
+            <img src="img/projeto9-6.webp" width="477" height="968" alt="Gestão de restaurante no celular: tela 1" loading="lazy">
+            <img src="img/projeto9-7.webp" width="477" height="968" alt="Gestão de restaurante no celular: tela 2" loading="lazy">
+            <img src="img/projeto9-8.webp" width="477" height="968" alt="Gestão de restaurante no celular: tela 3" loading="lazy">
+            <img src="img/projeto9-9.webp" width="477" height="968" alt="Gestão de restaurante no celular: tela 4" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="tag-line">SaaS · Food service</p>
+            <h3>Gestão de Restaurante</h3>
+            <p>Pedidos em tempo real e gestão completa do restaurante, no computador e no celular.</p>
+            <a class="link" href="https://sistema-pizzaria-one.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-<!-- JS Carrossel -->
-<script>
-document.querySelectorAll('.carousel').forEach(carousel => {
-    const images = carousel.querySelectorAll('img');
-    let index = 0;
+        <!-- Agenda -->
+        <article class="card reveal">
+          <div class="carousel" data-carousel>
+            <img src="img/projeto3-1.webp" width="1318" height="757" alt="Agenda online: painel administrativo" class="is-active">
+            <img src="img/projeto3-2.webp" width="380" height="775" alt="Agenda online: painel no celular" loading="lazy">
+            <img src="img/projeto4-1.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 1" loading="lazy">
+            <img src="img/projeto4-2.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 2" loading="lazy">
+            <img src="img/projeto4-3.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 3" loading="lazy">
+            <img src="img/projeto4-4.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 4" loading="lazy">
+            <img src="img/projeto4-5.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 5" loading="lazy">
+            <img src="img/projeto4-6.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 6" loading="lazy">
+            <img src="img/projeto4-7.webp" width="379" height="770" alt="Agenda online: app do cliente, tela 7" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="tag-line">SaaS · Salões e barbearias</p>
+            <h3>Agenda Online</h3>
+            <p>Gestão prática para salões e barbearias. O cliente agenda pelo celular; você gerencia no painel.</p>
+            <div class="links">
+              <a class="link" href="https://agenda-online-3jh6.vercel.app/" target="_blank" rel="noopener noreferrer">Painel <span aria-hidden="true">↗</span></a>
+              <a class="link" href="https://agenda-online-eta.vercel.app/" target="_blank" rel="noopener noreferrer">App do cliente <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-    const showImage = i => {
-        images.forEach(img => img.classList.remove("active"));
-        images[i].classList.add("active");
-    };
+        <!-- Leads -->
+        <article class="card card-wide reveal">
+          <div class="carousel" data-carousel>
+            <img src="img/projeto5-1.webp" width="1318" height="757" alt="Gestão de leads: dashboard" class="is-active">
+            <img src="img/projeto5-2.webp" width="1318" height="757" alt="Gestão de leads: tela 2" loading="lazy">
+            <img src="img/projeto5-3.webp" width="1318" height="757" alt="Gestão de leads: tela 3" loading="lazy">
+            <img src="img/projeto5-4.webp" width="1318" height="757" alt="Gestão de leads: tela 4" loading="lazy">
+            <img src="img/projeto5-5.webp" width="1318" height="757" alt="Gestão de leads: tela 5" loading="lazy">
+            <img src="img/projeto5-6.webp" width="1318" height="757" alt="Gestão de leads: tela 6" loading="lazy">
+            <img src="img/projeto5-7.webp" width="379" height="770" alt="Gestão de leads no celular: tela 1" loading="lazy">
+            <img src="img/projeto5-8.webp" width="379" height="770" alt="Gestão de leads no celular: tela 2" loading="lazy">
+            <img src="img/projeto5-9.webp" width="379" height="770" alt="Gestão de leads no celular: tela 3" loading="lazy">
+            <img src="img/projeto5-10.webp" width="379" height="770" alt="Gestão de leads no celular: tela 4" loading="lazy">
+          </div>
+          <div class="card-body">
+            <p class="tag-line">CRM · Vendas</p>
+            <h3>Gestão de Leads</h3>
+            <p>Painel para organizar leads e acompanhar o funil de vendas. Nenhum contato esquecido.</p>
+            <a class="link" href="https://gestao-lead.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
 
-    const next = () => {
-        index = (index + 1) % images.length;
-        showImage(index);
-    };
-
-    const prev = () => {
-        index = (index - 1 + images.length) % images.length;
-        showImage(index);
-    };
-
-    carousel.querySelector(".next").addEventListener("click", next);
-    carousel.querySelector(".prev").addEventListener("click", prev);
-
-    setInterval(next, 3500);
-});
-</script>
-
-<script>
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.querySelector(".lightbox-img");
-const closeBtn = document.querySelector(".close-btn");
-const nextBtn = document.querySelector(".lightbox-next");
-const prevBtn = document.querySelector(".lightbox-prev");
-
-let currentImages = [];
-let currentIndex = 0;
-
-// Quando clicar na imagem do card → abrir lightbox
-document.querySelectorAll(".carousel img").forEach(img => {
-    img.addEventListener("click", e => {
-        const carousel = e.target.closest(".carousel");
-        currentImages = Array.from(carousel.querySelectorAll("img"));
-        currentIndex = currentImages.indexOf(e.target);
-
-        lightbox.style.display = "flex";
-        updateLightbox();
-    });
-});
-
-// Atualiza imagem mostrada
-function updateLightbox() {
-    lightboxImg.src = currentImages[currentIndex].src;
-}
-
-// Botões
-nextBtn.addEventListener("click", () => {
-    currentIndex = (currentIndex + 1) % currentImages.length;
-    updateLightbox();
-});
-
-prevBtn.addEventListener("click", () => {
-    currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
-    updateLightbox();
-});
-
-// Fechar
-closeBtn.addEventListener("click", () => {
-    lightbox.style.display = "none";
-});
-
-// Fechar clicando no fundo
-lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-        lightbox.style.display = "none";
-    }
-});
-</script>
-
-<!-- /PORTFÓLIO -->
-
-
-
-    <!-- Contact -->
-<section classs="contact" id="contact">
-    <h2>Contact <span>Me!</span></h2>
-
-    <form action="">
-        <div class="input-box">
-            <input type="text" placeholder="Full-Name">
-            <input type="email" placeholder="E-mail">
+      <!-- MAIS PROJETOS (gerado por JS a partir de JS/projects.js) -->
+      <div class="more-head">
+        <h3>Mais projetos</h3>
+        <div class="filters" role="group" aria-label="Filtrar projetos" data-filters>
+          <button type="button" aria-pressed="true" data-filter="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-filter="catalogo">Catálogos</button>
+          <button type="button" aria-pressed="false" data-filter="site">Sites</button>
+          <button type="button" aria-pressed="false" data-filter="app">Apps</button>
         </div>
-
-        <div class="input-box">
-            <input type="number" placeholder="Phone number">
-            <input type="text" placeholder="Subject">
-        </div>
-
-        <textarea cols="30" rows="10" placeholder="Message"></textarea>
-
-        <a href="#" class="btn">Send Message</a>
-    </form>
-</section>
-<!-- /Contact -->
-
-
-
-    <!-- About -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="IMAGENS/ft-principal.png" alt="About-me">
-        </div>
-
-        <div class="about-content">
-            <h3>About me</h3>
-            <h1>System<span> Analysis</span> and
-                <br><br><span> Development</span></br></br> </h1>
-
-            <p>
-    Olá! Meu nome é <strong>Diéssica Mattos</strong>, sou desenvolvedora em constante evolução e apaixonada por criar soluções que realmente fazem diferença no dia a dia dos meus clientes. Trabalho com desenvolvimento <strong>Front-end e Back-end</strong>, utilizando principalmente <strong>React</strong>, <strong>Node.js</strong>, além de práticas modernas de estilização e construção de interfaces intuitivas.
-    <br>
-
-    Tenho um olhar muito analítico e gosto de entender cada detalhe da necessidade do cliente, garantindo que a entrega seja não apenas funcional, mas também assertiva, clara e alinhada com o objetivo do projeto.
-    <br>
-
-    Sou movida por desafios e estou sempre em busca de aprimorar minhas habilidades, seja criando novos projetos, estudando tecnologias ou aplicando boas práticas de código. Acredito que um bom projeto nasce da combinação entre <strong>comunicação transparente</strong>, <strong>organização</strong> e <strong>responsabilidade</strong> — valores que levo para cada trabalho que realizo.
-    <br>
-
-    Hoje, além dos meus estudos em <strong>Análise e Desenvolvimento de Sistemas</strong>, atuo como freelancer, ajudando empresas e empreendedores a transformarem ideias em soluções digitais modernas, rápidas e eficientes.
-    <br>
-
-    Se você busca alguém comprometida, detalhista e que entrega resultados com qualidade e dedicação, vou adorar contribuir para o sucesso do seu projeto!
-</p>
-
-
-            <a href="#" class="btn">Read More</a>
-        </div>
+      </div>
+      <div class="grid" data-grid></div>
     </section>
-    <!-- /About -->
 
-    <footer>
-        <p>Copyright &copy; 2024 by &lt;/buenas&gt; All Rights Reserved</p>
-    </footer>
+    <!-- SERVIÇOS -->
+    <section class="section container" id="servicos">
+      <header class="section-head">
+        <p class="eyebrow">Serviços</p>
+        <h2>O que eu faço por você</h2>
+      </header>
 
-<script src="JS/script.js"></script>
+      <div class="services">
+        <article class="service reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+          <h3>Sistemas web e SaaS</h3>
+          <p>Agenda, ordens de serviço, pedidos, financeiro. Login, painel admin e cobrança recorrente.</p>
+        </article>
+        <article class="service reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5l8 4 8-4v14l-8-4z"/></svg>
+          <h3>Landing pages que vendem</h3>
+          <p>Página rápida, pronta para Google Ads e Meta Ads, com botão direto para o WhatsApp.</p>
+        </article>
+        <article class="service reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <h3>Catálogos e cardápios digitais</h3>
+          <p>Seu cliente escolhe pelo celular e o pedido chega pronto no WhatsApp.</p>
+        </article>
+        <article class="service reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>Segurança e boas práticas</h3>
+          <p>Autenticação, dados isolados por empresa, HTTPS, headers de segurança e backups.</p>
+        </article>
+      </div>
+
+      <!-- PROCESSO -->
+      <ol class="steps">
+        <li class="reveal"><span>01</span><h4>Conversa</h4><p>Entendo o problema do seu negócio.</p></li>
+        <li class="reveal"><span>02</span><h4>Proposta</h4><p>Escopo, prazo e valor fechados.</p></li>
+        <li class="reveal"><span>03</span><h4>Entregas semanais</h4><p>Você acompanha e testa cada etapa.</p></li>
+        <li class="reveal"><span>04</span><h4>No ar</h4><p>Deploy, treinamento e suporte.</p></li>
+      </ol>
+    </section>
+
+    <!-- STACK -->
+    <section class="section container" id="stack">
+      <header class="section-head">
+        <p class="eyebrow">Stack</p>
+        <h2>Tecnologias que uso</h2>
+      </header>
+
+      <div class="stack-grid">
+        <div class="stack-box reveal">
+          <h3>Front-end</h3>
+          <ul class="chips"><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind</li><li>shadcn/ui</li><li>Vite</li><li>PWA</li></ul>
+        </div>
+        <div class="stack-box reveal">
+          <h3>Back-end</h3>
+          <ul class="chips"><li>Node.js</li><li>C#</li><li>ASP.NET</li><li>Python</li><li>APIs REST</li></ul>
+        </div>
+        <div class="stack-box reveal">
+          <h3>Dados</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>SQL</li><li>Supabase</li><li>Prisma</li><li>Firebase</li></ul>
+        </div>
+        <div class="stack-box reveal">
+          <h3>Deploy e negócio</h3>
+          <ul class="chips"><li>Vercel</li><li>Git / GitHub</li><li>Asaas</li><li>SEO</li><li>Google Ads</li><li>Meta Ads</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section container about" id="sobre">
+      <div class="about-img reveal">
+        <img src="img/ft-principal.webp" width="760" height="1351" alt="Foto de Diéssica Mattos com a mão no queixo" loading="lazy">
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Sobre</p>
+        <h2>Dev que entende de negócio.</h2>
+        <p>Sou desenvolvedora full-stack e estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>. Além de atender clientes, crio meus próprios SaaS sob a marca <strong>AdaptU</strong> — então sei o que é precisar vender, não só programar.</p>
+        <p>Antes de escrever código, entendo a rotina do seu negócio. O resultado: sistema simples de usar, seguro e que resolve o problema certo.</p>
+        <ul class="checks">
+          <li>Comunicação clara, sem "tecniquês"</li>
+          <li>Entregas semanais para você acompanhar</li>
+          <li>Código organizado e fácil de evoluir</li>
+        </ul>
+        <a class="btn btn-ghost" href="CV DIÉSSICA MATTOS.pdf" download>Baixar currículo</a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section container contact" id="contato">
+      <div class="contact-box reveal">
+        <header class="section-head">
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos tirar sua ideia do papel?</h2>
+          <p class="section-sub">Conte o que você precisa. Eu respondo pelo WhatsApp.</p>
+        </header>
+
+        <form class="form" data-form novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+            <p class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="negocio">Seu negócio</label>
+            <input id="negocio" name="negocio" type="text" placeholder="Ex.: barbearia, oficina, loja" maxlength="80">
+          </div>
+          <div class="field field-full">
+            <label for="mensagem">O que você precisa?</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required maxlength="800" placeholder="Ex.: quero que meus clientes agendem pelo celular"></textarea>
+            <p class="error" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn field-full">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-sm"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>
+            Enviar pelo WhatsApp
+          </button>
+        </form>
+
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/di%C3%A9ssica-mattos-9871a6275/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/diessicamattos" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span data-year>2026</span> Diéssica Mattos · Feito à mão com HTML, CSS e JS.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <dialog class="lightbox" data-lightbox aria-label="Imagem ampliada">
+    <button type="button" class="lb-close" data-lb-close aria-label="Fechar">✕</button>
+    <button type="button" class="lb-nav lb-prev" data-lb-prev aria-label="Imagem anterior">‹</button>
+    <img alt="" data-lb-img>
+    <button type="button" class="lb-nav lb-next" data-lb-next aria-label="Próxima imagem">›</button>
+    <p class="lb-count" data-lb-count></p>
+  </dialog>
+
+  <script src="JS/projects.js" defer></script>
+  <script src="JS/script.js" defer></script>
 </body>
 </html>
